@@ -42,7 +42,6 @@ func (pm *PlayerManager) Play(index int) {
 	pm.currentIdx = index
 
 	f, err := os.Open(pm.playlist[pm.currentIdx].FilePath)
-
 	if err != nil {
 		log.Printf("Error opening file: %v\n", err)
 		return
